@@ -41,6 +41,7 @@ ui = true
 "ziran/time" = "065b766d317618bfd9526eedb4aaed79050a38ab"
 "ziran/ui" = "d280393d09c5b5f1a87e9df3377d4b92830a1880"
 "ziran/websocket" = "6ac2351763a17b3be7010d82b2d9ec5f7366210b"
+"ziran/zip" = "07316212fee4d67daed2f3d8400de1704579707d"
 
 [sources]
 "waozi/diary" = "../diary"
@@ -78,3 +79,4 @@ ui = true
 "ziran/time" = "../../ziran/modules/time"
 "ziran/ui" = "../../ziran/modules/ui"
 "ziran/websocket" = "../../ziran/modules/websocket"
+"ziran/zip" = "../../ziran/modules/zip"
