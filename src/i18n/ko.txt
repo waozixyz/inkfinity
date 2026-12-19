@@ -42,3 +42,8 @@ apps_done|완독
 apps_table|표
 apps_cards|카드
 apps_profile|프로필
+apps_term|제목 또는 저자
+apps_search|검색
+apps_more|책 더 보기
+apps_empty|검색된 책이 없습니다.
+apps_search_error|카탈로그를 검색할 수 없습니다.

@@ -1,9 +1,26 @@
+import { catalog, catalogUrl } from "../src/catalog";
 import { print } from "ziran";
 import { recognize } from "../src/paperclip";
 import { validDate } from "../src/dates";
 import { chapters, selectVolume, encodeNotes, decodeNotes } from "../src/reader/book";
 
 export function main() {
+  const result = catalog(
+    '<feed xmlns="http://www.w3.org/2005/Atom"><link rel="next"/>' +
+      "<entry><id>https://www.gutenberg.org/ebooks/subjects/search.opds</id></entry>" +
+      "<entry><id>https://www.gutenberg.org/ebooks/5200.opds</id>" +
+      '<title>A &amp; B</title><content type="text">Franz Kafka</content></entry></feed>'
+  );
+  if (
+    !result ||
+    !result.next ||
+    result.items.length !== 1 ||
+    result.items[0].id !== "5200" ||
+    recognize("A & B", "", result.items).author !== "Franz Kafka" ||
+    catalog("<html>error</html>") ||
+    !catalogUrl("A & B", 1).includes("A%20%26%20B&start_index=26")
+  )
+    throw new Error("catalog");
   const shelf = [{ id: "tao", title: "Tao Te Ching", author: "Lao Tzu" }];
   const named = recognize("Jane Austen - Emma.txt", "", shelf);
   const tagged = recognize(

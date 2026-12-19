@@ -42,3 +42,8 @@ apps_done|已读
 apps_table|表格
 apps_cards|卡片
 apps_profile|个人资料
+apps_term|书名或作者
+apps_search|搜索
+apps_more|更多图书
+apps_empty|未找到图书。
+apps_search_error|无法搜索目录。

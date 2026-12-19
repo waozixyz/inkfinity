@@ -42,3 +42,8 @@ apps_done|Přečtené
 apps_table|Tabulka
 apps_cards|Karty
 apps_profile|Profil
+apps_term|Název nebo autor
+apps_search|Hledat
+apps_more|Další knihy
+apps_empty|Žádné knihy nenalezeny.
+apps_search_error|Katalog se nepodařilo prohledat.

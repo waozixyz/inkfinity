@@ -42,3 +42,8 @@ apps_done|Concluídos
 apps_table|Tabela
 apps_cards|Cartões
 apps_profile|Perfil
+apps_term|Título ou autor
+apps_search|Buscar
+apps_more|Mais livros
+apps_empty|Nenhum livro encontrado.
+apps_search_error|Não foi possível pesquisar no catálogo.

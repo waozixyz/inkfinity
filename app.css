@@ -110,3 +110,11 @@
   width: 100%;
   font-size: 16px;
 }
+
+.ink-row.ink-field {
+  flex-direction: row;
+  min-height: 42px;
+}
+.ink-row.ink-field input {
+  width: auto;
+}

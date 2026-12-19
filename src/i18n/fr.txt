@@ -42,3 +42,8 @@ apps_done|Terminés
 apps_table|Tableau
 apps_cards|Cartes
 apps_profile|Profil
+apps_term|Titre ou auteur
+apps_search|Rechercher
+apps_more|Plus de livres
+apps_empty|Aucun livre trouvé.
+apps_search_error|Recherche dans le catalogue impossible.

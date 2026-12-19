@@ -42,3 +42,8 @@ apps_done|Completed
 apps_table|Table
 apps_cards|Cards
 apps_profile|Profile
+apps_term|Title or author
+apps_search|Search
+apps_more|More books
+apps_empty|No books found.
+apps_search_error|Could not search the catalog.

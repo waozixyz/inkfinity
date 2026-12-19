@@ -42,3 +42,8 @@ apps_done|Прочитано
 apps_table|Таблица
 apps_cards|Карточки
 apps_profile|Профиль
+apps_term|Название или автор
+apps_search|Искать
+apps_more|Ещё книги
+apps_empty|Книги не найдены.
+apps_search_error|Ошибка поиска по каталогу.

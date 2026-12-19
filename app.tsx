@@ -19,9 +19,20 @@ import "ziran/mui/accordion.css";
 import "ziran/mui/platform.css";
 import { createEmbeddedDiary, EmbeddedDiary } from "waozi/diary/embedded";
 import { accountKey, diaryScope, owner, word } from "./src/session";
-import { books, loadShelf, acquire, open, status, transferFrame } from "./src/library";
+import {
+  matches,
+  query,
+  more,
+  search,
+  books,
+  loadShelf,
+  acquire,
+  open,
+  status,
+  transferFrame
+} from "./src/library";
 import { draft, edit, invalid, loadRecords, records, cards, save } from "./src/records";
-import { classics, recognize, type Book } from "./src/paperclip";
+import { recognize, type Book } from "./src/paperclip";
 import { ReaderOverlay, libraryBack, reading } from "./src/reader/view";
 import cover from "./src/reader/tao-te-ching.png";
 import "./app.css";
@@ -77,6 +88,7 @@ function frame(time: number) {
   const switched = owner.value !== key;
   if (switched) {
     owner.value = key;
+    store.value = false;
     reading.value = false;
     loadShelf();
     loadRecords();
@@ -113,8 +125,25 @@ function Shelf() {
           {text("import")}
         </button>
       </div>
+      {store.value ? (
+        <div className="ink-row ink-field">
+          <input
+            aria-label={text("term")}
+            placeholder={text("term")}
+            value={query.value}
+            style="flex:1;min-width:100px"
+            onInput={(value: string) => {
+              query.value = value;
+              more.value = false;
+            }}
+          />
+          <button disabled={downloading} onClick={() => search()}>
+            {text("search")}
+          </button>
+        </div>
+      ) : undefined}
       {status.value ? <p role="status">{text(status.value)}</p> : undefined}
-      {(store.value ? classics : books.value).map((book) => {
+      {(store.value ? matches.value : books.value).map((book) => {
         const owned = books.value.some((item) => item.id === book.id);
         return (
           <div className="ink-book" key={book.id}>
@@ -137,6 +166,11 @@ function Shelf() {
           </div>
         );
       })}
+      {store.value && more.value ? (
+        <button disabled={downloading} onClick={() => search(true)}>
+          {text("more")}
+        </button>
+      ) : undefined}
     </section>
   );
 }
@@ -165,7 +199,7 @@ function Records() {
         ))}
         <button
           onClick={() => {
-            const found = recognize(item.title, "", books.value);
+            const found = recognize(item.title, "", [...books.value, ...matches.value]);
             draft.value = {
               ...item,
               title: found.title,

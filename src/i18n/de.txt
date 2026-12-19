@@ -42,3 +42,8 @@ apps_done|Gelesen
 apps_table|Tabelle
 apps_cards|Karten
 apps_profile|Profil
+apps_term|Titel oder Autor
+apps_search|Suchen
+apps_more|Weitere Bücher
+apps_empty|Keine Bücher gefunden.
+apps_search_error|Katalogsuche fehlgeschlagen.

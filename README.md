@@ -8,8 +8,12 @@ graph, links the live checkouts for C module declarations, builds `build/inkfini
 and packages that image as `build/inkfinity` for the native renderer.
 
 - Read the illustrated Tao Te Ching, import UTF-8 plain text or Markdown as text,
-  or download an English classic from Project Gutenberg. Imports are limited to
-  1 MiB per book and are stored locally. Check local copyright terms before downloading.
+  or search Project Gutenberg by title or author. Select More books to load the
+  next results. Clear the query and search to return to featured titles.
+- The native picker opens one file at a time. Imports and online downloads
+  require a UTF-8 text edition up to 1 MiB. The shelf stores copies for offline
+  reading. PDF, EPUB and automatic folder indexing are not supported.
+  Check local copyright terms before downloading.
 - Paperclip reads Title and Author headers, Markdown headings, `Author - Title`
   and `Title by Author` filenames. It also matches titles against the shelf and catalog.
 - Log a book from the shelf or Records. Enter dates as YYYY-MM-DD and optional

@@ -42,3 +42,8 @@ apps_done|読了
 apps_table|表
 apps_cards|カード
 apps_profile|プロフィール
+apps_term|書名または著者
+apps_search|検索
+apps_more|さらに表示
+apps_empty|本が見つかりません。
+apps_search_error|カタログを検索できませんでした。
