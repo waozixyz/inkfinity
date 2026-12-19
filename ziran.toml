@@ -6,9 +6,8 @@ sequence = 1
 ui = true
 
 [dependencies]
-"waozi/diary" = "ecc27f517790080edb8335e9d53e2b81d2b3532d"
+"waozi/diary" = "e696285d72b78b9d76020ad9656c322d1443f919"
 "waozi/entity" = "bd3c47a32ef9455559fd60aeb6b1102cfe0e5e54"
-"waozi/printing" = "0b3ea93f7768f09db3c6e1d53a4c53d2a3bc1f35"
 "ziran/app" = "997f9ce73364fea8cdef71b7503e0f958f7ae2d0"
 "ziran/argon2id" = "a6c72f4fe16e2b5b52f0cd417eaab1dd512df257"
 "ziran/bytes" = "088119b7cfea01cd8d94c22e28276c6c62181f70"
@@ -29,7 +28,6 @@ ui = true
 "ziran/namespace" = "fe08741e1e8676529d59fdcbb81e530dc1a928de"
 "ziran/ocr" = "0e02d5241b25264f6559801e87f50c4b0cd964e2"
 "ziran/oqs" = "1877b737f9bb1bb0c7d458877d5c313ad2992fa6"
-"ziran/print" = "128b8095b71d7604df2cf7a850c7d441f8274456"
 "ziran/qr" = "4140e7cefe4d0989cc818bfadcc5a1fb8d367466"
 "ziran/react" = "ec3a6670f9c9a4bb45155e6767fab3e36d57ac0d"
 "ziran/rpc" = "241940b310b2eeaceb832d2fe9b2fed2de6f5f09"
@@ -46,7 +44,6 @@ ui = true
 [sources]
 "waozi/diary" = "../diary"
 "waozi/entity" = "../entity"
-"waozi/printing" = "../printing"
 "ziran/app" = "../../ziran/modules/app"
 "ziran/argon2id" = "../../ziran/modules/argon2id"
 "ziran/bytes" = "../../ziran/modules/bytes"
@@ -67,7 +64,6 @@ ui = true
 "ziran/namespace" = "../../ziran/modules/namespace"
 "ziran/ocr" = "../../ziran/modules/ocr"
 "ziran/oqs" = "../../ziran/modules/oqs"
-"ziran/print" = "../../ziran/modules/print"
 "ziran/qr" = "../../ziran/modules/qr"
 "ziran/react" = "../../ziran/modules/react"
 "ziran/rpc" = "../../ziran/modules/rpc"
