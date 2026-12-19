@@ -1,0 +1,44 @@
+apps_previous|Anterior
+apps_next|Próximo
+apps_tab_diary|Diário
+apps_app_name_library|Biblioteca
+apps_back_button|Voltar
+apps_library_contents|Sumário
+apps_library_font_size|Tamanho da fonte
+apps_library_note|Nota sobre este trecho
+apps_library_annotations|Anotações
+apps_library_font|Fonte
+apps_library_layout|Disposição
+apps_library_highlight|Destacar seleção
+apps_library_typeface|Tipo de letra
+apps_library_font_system|Fonte do sistema
+apps_library_serif|Com serifa
+apps_library_margins|Margens
+apps_library_line_spacing|Espaçamento entre linhas
+apps_library_select_passage|Selecione um trecho para anotar
+apps_library_hide_images|Ocultar imagens
+apps_library_show_images|Mostrar imagens
+apps_library_light|Claro
+apps_library_dark|Escuro
+apps_library_close|Fechar
+apps_import|Importar texto
+apps_open|Ler
+apps_cancel|Cancelar
+apps_error|Não foi possível abrir o livro.
+apps_loading|Carregando…
+apps_download|Baixar
+apps_log|Registrar livro
+apps_records|Registros
+apps_title|Título
+apps_author|Autor
+apps_start|Início
+apps_end|Fim
+apps_rating|Nota (1–10)
+apps_fill|Preencher dados
+apps_invalid|Confira o título, as datas e a nota.
+apps_save|Salvar
+apps_reading|Em andamento
+apps_done|Concluídos
+apps_table|Tabela
+apps_cards|Cartões
+apps_profile|Perfil

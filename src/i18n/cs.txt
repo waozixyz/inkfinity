@@ -1,0 +1,44 @@
+apps_previous|Předchozí
+apps_next|Další
+apps_tab_diary|Deník
+apps_app_name_library|Knihovna
+apps_back_button|Zpět
+apps_library_contents|Obsah
+apps_library_font_size|Velikost písma
+apps_library_note|Poznámka k této pasáži
+apps_library_annotations|Poznámky
+apps_library_font|Písmo
+apps_library_layout|Rozvržení
+apps_library_highlight|Zvýraznit výběr
+apps_library_typeface|Druh písma
+apps_library_font_system|Systémové písmo
+apps_library_serif|Patkové písmo
+apps_library_margins|Okraje
+apps_library_line_spacing|Řádkování
+apps_library_select_passage|Vyberte pasáž pro poznámku
+apps_library_hide_images|Skrýt obrázky
+apps_library_show_images|Zobrazit obrázky
+apps_library_light|Světlý
+apps_library_dark|Tmavý
+apps_library_close|Zavřít
+apps_import|Importovat text
+apps_open|Číst
+apps_cancel|Zrušit
+apps_error|Knihu nelze otevřít.
+apps_loading|Načítání…
+apps_download|Stáhnout
+apps_log|Zapsat knihu
+apps_records|Záznamy
+apps_title|Název
+apps_author|Autor
+apps_start|Začátek
+apps_end|Konec
+apps_rating|Hodnocení (1–10)
+apps_fill|Doplnit údaje
+apps_invalid|Zkontrolujte název, data a hodnocení.
+apps_save|Uložit
+apps_reading|Rozečtené
+apps_done|Přečtené
+apps_table|Tabulka
+apps_cards|Karty
+apps_profile|Profil

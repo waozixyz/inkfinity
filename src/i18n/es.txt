@@ -1,0 +1,44 @@
+apps_previous|Anterior
+apps_next|Siguiente
+apps_tab_diary|Diario
+apps_app_name_library|Biblioteca
+apps_back_button|Atrás
+apps_library_contents|Índice
+apps_library_font_size|Tamaño de letra
+apps_library_note|Nota sobre este pasaje
+apps_library_annotations|Anotaciones
+apps_library_font|Fuente
+apps_library_layout|Diseño
+apps_library_highlight|Resaltar selección
+apps_library_typeface|Tipo de letra
+apps_library_font_system|Fuente del sistema
+apps_library_serif|Con serifa
+apps_library_margins|Márgenes
+apps_library_line_spacing|Interlineado
+apps_library_select_passage|Selecciona un pasaje para anotarlo
+apps_library_hide_images|Ocultar imágenes
+apps_library_show_images|Mostrar imágenes
+apps_library_light|Claro
+apps_library_dark|Oscuro
+apps_library_close|Cerrar
+apps_import|Importar texto
+apps_open|Leer
+apps_cancel|Cancelar
+apps_error|No se pudo abrir el libro.
+apps_loading|Cargando…
+apps_download|Descargar
+apps_log|Registrar libro
+apps_records|Registro
+apps_title|Título
+apps_author|Autor
+apps_start|Inicio
+apps_end|Fin
+apps_rating|Puntuación (1–10)
+apps_fill|Completar datos
+apps_invalid|Revisa el título, las fechas y la puntuación.
+apps_save|Guardar
+apps_reading|En curso
+apps_done|Terminados
+apps_table|Tabla
+apps_cards|Tarjetas
+apps_profile|Perfil

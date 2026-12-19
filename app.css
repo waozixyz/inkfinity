@@ -1,0 +1,112 @@
+.ink,
+.ink-shell,
+.ink-stack,
+.ink-copy,
+.ink-entry,
+.ink-scroll {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+.ink {
+  height: 100vh;
+  color: var(--mui-text);
+  background: var(--mui-surface);
+  align-items: center;
+}
+.ink-shell {
+  width: 100%;
+  max-width: 740px;
+  height: 100%;
+  gap: 14px;
+  padding: 16px 0;
+}
+.ink-row,
+.ink-book,
+.ink-table {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ink-row {
+  flex-wrap: wrap;
+}
+.ink header h1 {
+  flex: 1;
+  margin: 0;
+  font-size: 28px;
+  font-family: serif;
+}
+.ink-scroll {
+  flex: 1;
+  overflow-y: auto;
+}
+.ink-stack {
+  gap: 14px;
+  flex-shrink: 0;
+  padding-bottom: 24px;
+}
+.ink-copy {
+  gap: 6px;
+  flex: 1;
+}
+.ink-copy strong {
+  font-size: 19px;
+}
+.ink-copy span {
+  color: var(--mui-text-secondary);
+}
+.ink-row button,
+.ink-stack > button,
+.ink-field input {
+  min-height: 42px;
+  border-radius: 12px;
+  padding: 8px 12px;
+  border: 1px solid var(--mui-outline);
+  background: var(--mui-surface);
+  color: var(--mui-text);
+}
+.ink nav button {
+  flex: 1;
+  padding: 6px;
+}
+.ink-book,
+.ink-stack button.ink-entry {
+  padding: 16px;
+  gap: 12px;
+  border-radius: 16px;
+  background: var(--mui-surface-container);
+  text-align: left;
+}
+.ink-stack .ink-table {
+  gap: 4px;
+  padding: 6px 3px;
+  font-size: 12px;
+  text-align: left;
+}
+.ink-table span {
+  width: 76px;
+}
+.ink-table span:first-child {
+  flex: 1;
+  min-width: 0;
+}
+.ink-table span:last-child {
+  width: 18px;
+}
+.ink-shell .diary-embedded {
+  flex: 1;
+  min-height: 0;
+}
+.ink-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 68px;
+  flex-shrink: 0;
+}
+.ink-field input {
+  width: 100%;
+  font-size: 16px;
+}

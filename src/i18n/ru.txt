@@ -1,0 +1,44 @@
+apps_previous|Назад
+apps_next|Далее
+apps_tab_diary|Дневник
+apps_app_name_library|Библиотека
+apps_back_button|Назад
+apps_library_contents|Содержание
+apps_library_font_size|Размер шрифта
+apps_library_note|Заметка к этому отрывку
+apps_library_annotations|Заметки
+apps_library_font|Шрифт
+apps_library_layout|Оформление
+apps_library_highlight|Выделить выбранный текст
+apps_library_typeface|Гарнитура
+apps_library_font_system|Системный шрифт
+apps_library_serif|С засечками
+apps_library_margins|Поля
+apps_library_line_spacing|Межстрочный интервал
+apps_library_select_passage|Выберите отрывок для заметки
+apps_library_hide_images|Скрыть изображения
+apps_library_show_images|Показать изображения
+apps_library_light|Светлая
+apps_library_dark|Тёмная
+apps_library_close|Закрыть
+apps_import|Импорт текста
+apps_open|Читать
+apps_cancel|Отмена
+apps_error|Не удалось открыть книгу.
+apps_loading|Загрузка…
+apps_download|Скачать
+apps_log|Записать книгу
+apps_records|Записи
+apps_title|Название
+apps_author|Автор
+apps_start|Начало
+apps_end|Конец
+apps_rating|Оценка (1–10)
+apps_fill|Заполнить данные
+apps_invalid|Проверьте название, даты и оценку.
+apps_save|Сохранить
+apps_reading|Читаю
+apps_done|Прочитано
+apps_table|Таблица
+apps_cards|Карточки
+apps_profile|Профиль

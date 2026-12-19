@@ -1,0 +1,44 @@
+apps_previous|이전
+apps_next|다음
+apps_tab_diary|일기
+apps_app_name_library|서재
+apps_back_button|뒤로
+apps_library_contents|목차
+apps_library_font_size|글자 크기
+apps_library_note|이 구절에 대한 메모
+apps_library_annotations|주석
+apps_library_font|글꼴
+apps_library_layout|쪽 구성
+apps_library_highlight|선택한 구절 강조
+apps_library_typeface|글꼴 종류
+apps_library_font_system|시스템 글꼴
+apps_library_serif|세리프체
+apps_library_margins|여백
+apps_library_line_spacing|줄 간격
+apps_library_select_passage|주석을 달 구절을 선택하세요
+apps_library_hide_images|이미지 숨기기
+apps_library_show_images|이미지 보기
+apps_library_light|라이트
+apps_library_dark|다크
+apps_library_close|닫기
+apps_import|텍스트 가져오기
+apps_open|읽기
+apps_cancel|취소
+apps_error|책을 열 수 없습니다.
+apps_loading|불러오는 중…
+apps_download|다운로드
+apps_log|책 기록
+apps_records|독서 기록
+apps_title|제목
+apps_author|저자
+apps_start|시작일
+apps_end|종료일
+apps_rating|평점 (1–10)
+apps_fill|정보 채우기
+apps_invalid|제목, 날짜와 평점을 확인하세요.
+apps_save|저장
+apps_reading|읽는 중
+apps_done|완독
+apps_table|표
+apps_cards|카드
+apps_profile|프로필

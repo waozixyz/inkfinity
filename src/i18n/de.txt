@@ -1,0 +1,44 @@
+apps_previous|Zurück
+apps_next|Weiter
+apps_tab_diary|Tagebuch
+apps_app_name_library|Bibliothek
+apps_back_button|Zurück
+apps_library_contents|Inhalt
+apps_library_font_size|Schriftgröße
+apps_library_note|Notiz zu dieser Textstelle
+apps_library_annotations|Anmerkungen
+apps_library_font|Schrift
+apps_library_layout|Seitenlayout
+apps_library_highlight|Auswahl hervorheben
+apps_library_typeface|Schriftart
+apps_library_font_system|Systemschrift
+apps_library_serif|Serifenschrift
+apps_library_margins|Seitenränder
+apps_library_line_spacing|Zeilenabstand
+apps_library_select_passage|Wähle eine Textstelle für eine Anmerkung
+apps_library_hide_images|Bilder ausblenden
+apps_library_show_images|Bilder anzeigen
+apps_library_light|Hell
+apps_library_dark|Dunkel
+apps_library_close|Schließen
+apps_import|Text importieren
+apps_open|Lesen
+apps_cancel|Abbrechen
+apps_error|Das Buch konnte nicht geöffnet werden.
+apps_loading|Laden…
+apps_download|Herunterladen
+apps_log|Buch erfassen
+apps_records|Leseliste
+apps_title|Titel
+apps_author|Autor
+apps_start|Beginn
+apps_end|Ende
+apps_rating|Bewertung (1–10)
+apps_fill|Details ergänzen
+apps_invalid|Titel, Daten und Bewertung prüfen.
+apps_save|Speichern
+apps_reading|In Arbeit
+apps_done|Gelesen
+apps_table|Tabelle
+apps_cards|Karten
+apps_profile|Profil
