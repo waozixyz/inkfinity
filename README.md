@@ -17,9 +17,15 @@ and packages that image as `build/inkfinity` for the native renderer.
   Cancelling leaves completed copies on the shelf. Folder access ends when
   leaving the gallery, changing accounts or closing Inkfinity. Folder selection
   is available on Linux, Android and browsers with directory inputs.
-- Imports and online downloads
-  require a UTF-8 text edition up to 1 MiB. The shelf stores copies for offline
-  reading. PDF, EPUB and automatic folder indexing are not supported.
+- Choose EPUB to import an unencrypted, reflowable book. Inkfinity saves the
+  title, first creator and readable text in the book’s declared reading order.
+  Contents lists each text section. Reopening the book resumes your position.
+  Images, styles, scripts, non-linear supplements and fixed layouts are excluded.
+  The importer accepts archives up to 16 MiB, with at most 256 linear XHTML
+  documents of up to 1 MiB each, 4 MiB combined and 1,048,576 UTF-16 code units.
+- Plain text imports and online downloads require UTF-8 text up to 1 MiB.
+  The shelf stores copies for offline reading. PDF and automatic folder indexing
+  are not supported.
   Check local copyright terms before downloading.
 - Paperclip reads Title and Author headers, Markdown headings, `Author - Title`
   and `Title by Author` filenames. It also matches titles against the shelf and catalog.

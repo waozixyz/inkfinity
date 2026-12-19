@@ -275,26 +275,39 @@ export function selectVolume(id: string, title: string, body: string) {
   let parts = original;
   if (id !== "tao") {
     parts = [];
-    let section = "";
-    for (const line of body.split("\n")) {
-      // The paginator breaks between lines. Keep long prose paragraphs readable
-      // on a phone, even when the source has no manual line breaks.
-      let from = 0;
-      while (line.length - from > 96) {
-        let end = from + 96;
-        while (end > from + 60 && line.charAt(end) !== " ") end--;
-        if (end === from + 60) end = from + 96;
-        if (line.charCodeAt(end) >= 0xdc00 && line.charCodeAt(end) <= 0xdfff) end++;
-        section += line.slice(from, end) + "\n";
-        from = line.charAt(end) === " " ? end + 1 : end;
+    const epub = id.startsWith("epub-");
+    const documents: string[] = epub ? JSON.parse(body) : [body];
+    for (const document of documents) {
+      const split = epub ? document.indexOf("\n") : -1;
+      const heading = epub ? document.slice(0, split) : title;
+      let section = "";
+      for (const line of document.slice(split + 1).split("\n")) {
+        // The paginator breaks between lines. Keep long prose paragraphs readable
+        // on a phone, even when the source has no manual line breaks.
+        let from = 0;
+        while (line.length - from > 96) {
+          let end = from + 96;
+          while (end > from + 60 && line.charAt(end) !== " ") end--;
+          if (end === from + 60) end = from + 96;
+          if (line.charCodeAt(end) >= 0xdc00 && line.charCodeAt(end) <= 0xdfff) end++;
+          section += line.slice(from, end) + "\n";
+          from = line.charAt(end) === " " ? end + 1 : end;
+        }
+        section += line.slice(from) + "\n";
+        if (
+          !epub &&
+          section.length >= 6000 &&
+          (!line.trim() || section.length >= 9000)
+        ) {
+          parts.push(title + " · " + (parts.length + 1) + "\n" + section);
+          section = "";
+        }
       }
-      section += line.slice(from) + "\n";
-      if (section.length >= 6000 && (!line.trim() || section.length >= 9000)) {
-        parts.push(title + " · " + (parts.length + 1) + "\n" + section);
-        section = "";
-      }
+      if (section.trim())
+        parts.push(
+          (epub ? heading : title + " · " + (parts.length + 1)) + "\n" + section
+        );
     }
-    if (section.trim()) parts.push(title + " · " + (parts.length + 1) + "\n" + section);
   }
   volume.id = id;
   volume.title = title;

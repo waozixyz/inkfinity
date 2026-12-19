@@ -51,3 +51,5 @@ apps_folder|Папка
 apps_browse|Обзор
 apps_selected|Импортировать выбранное
 apps_folder_error|Не удалось открыть папку.
+apps_epub|Импорт EPUB
+apps_epub_error|Не удалось импортировать книгу. Выберите незашифрованный EPUB с гибкой вёрсткой.

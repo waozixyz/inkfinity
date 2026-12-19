@@ -18,6 +18,7 @@ import "ziran/mui/progress.css";
 import "ziran/mui/accordion.css";
 import "ziran/mui/platform.css";
 import { createEmbeddedDiary, EmbeddedDiary } from "waozi/diary/embedded";
+import { importing, rejected, chooseEpub, cancelEpub } from "./src/epub-import";
 import { accountKey, diaryScope, owner, word } from "./src/session";
 import {
   matches,
@@ -113,7 +114,14 @@ function logBook(book: Book) {
   tab.value = "records";
 }
 function Shelf() {
-  const downloading = status.value === "loading" || busy.value;
+  const downloading = status.value === "loading" || busy.value || importing.value;
+  if (importing.value)
+    return (
+      <div className="ink-row">
+        <span role="status">{text("loading")}</span>
+        <button onClick={cancelEpub}>{text("cancel")}</button>
+      </div>
+    );
   if (folder.value || busy.value) {
     const count = gallery.value.filter((item) => item.selected).length;
     return (
@@ -161,6 +169,7 @@ function Shelf() {
       <div className="ink-row">
         <button
           onClick={() => {
+            cancelEpub();
             store.value = !store.value;
           }}
         >
@@ -169,6 +178,7 @@ function Shelf() {
         <button
           disabled={downloading}
           onClick={() => {
+            cancelEpub();
             store.value = false;
             acquire(language.value);
           }}
@@ -178,12 +188,24 @@ function Shelf() {
         <button
           disabled={downloading}
           onClick={() => {
+            cancelEpub();
             store.value = false;
             status.value = "";
             browse(language.value);
           }}
         >
           {text("folder")}
+        </button>
+        <button
+          disabled={downloading}
+          onClick={() => {
+            closeGallery();
+            store.value = false;
+            status.value = "";
+            chooseEpub(language.value);
+          }}
+        >
+          EPUB
         </button>
       </div>
       {store.value ? (
@@ -203,6 +225,7 @@ function Shelf() {
           </button>
         </div>
       ) : undefined}
+      {rejected.value ? <span role="alert">{text("epub_error")}</span> : undefined}
       {failed.value ? <span role="alert">{text("folder_error")}</span> : undefined}
       {status.value ? <p role="status">{text(status.value)}</p> : undefined}
       {(store.value ? matches.value : books.value).map((book) => {
@@ -363,6 +386,10 @@ function App() {
       onKeyDown={(e) => {
         if (e.key !== "Escape") return false;
         if (libraryBack()) return true;
+        if (importing.value || rejected.value) {
+          cancelEpub();
+          return true;
+        }
         if (folder.value || busy.value) {
           closeGallery();
           return true;
@@ -386,6 +413,7 @@ function App() {
             <h1>Inkfinity</h1>
             <button
               onClick={() => {
+                cancelEpub();
                 closeGallery();
                 tab.value = "profile";
               }}
@@ -400,7 +428,10 @@ function App() {
                 aria-pressed={key === tab.value}
                 style={key === tab.value ? "background:#21594f;color:#ffffff" : ""}
                 onClick={() => {
-                  if (key !== "app_name_library") closeGallery();
+                  if (key !== "app_name_library") {
+                    closeGallery();
+                    cancelEpub();
+                  }
                   tab.value = key;
                 }}
               >

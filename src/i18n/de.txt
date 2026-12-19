@@ -51,3 +51,5 @@ apps_folder|Ordner
 apps_browse|Durchsuchen
 apps_selected|Auswahl importieren
 apps_folder_error|Ordner konnte nicht geöffnet werden.
+apps_epub|EPUB importieren
+apps_epub_error|Import fehlgeschlagen. Wähle ein unverschlüsseltes EPUB mit flexiblem Layout.

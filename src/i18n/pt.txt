@@ -51,3 +51,5 @@ apps_folder|Pasta
 apps_browse|Procurar
 apps_selected|Importar seleção
 apps_folder_error|Não foi possível abrir a pasta.
+apps_epub|Importar EPUB
+apps_epub_error|Não foi possível importar. Escolha um EPUB sem criptografia com layout fluido.

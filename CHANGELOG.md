@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Import local unencrypted, reflowable EPUB books. Read chapters in the
+  publisher’s order and resume from the saved page for the active account.
+
 - Browse a chosen folder and import selected text and Markdown books. Keep
   same-named books separate and release folder access on account changes.
 

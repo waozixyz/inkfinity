@@ -51,3 +51,5 @@ apps_folder|フォルダ
 apps_browse|参照
 apps_selected|選択した本を取り込む
 apps_folder_error|フォルダを開けませんでした。
+apps_epub|EPUB を取り込む
+apps_epub_error|取り込めませんでした。暗号化されていないリフロー型の EPUB を選んでください。

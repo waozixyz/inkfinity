@@ -51,3 +51,5 @@ apps_folder|Carpeta
 apps_browse|Explorar
 apps_selected|Importar selección
 apps_folder_error|No se pudo abrir la carpeta.
+apps_epub|Importar EPUB
+apps_epub_error|No se pudo importar. Elige un EPUB sin cifrar con diseño adaptable.

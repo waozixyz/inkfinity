@@ -51,3 +51,5 @@ apps_folder|Složka
 apps_browse|Procházet
 apps_selected|Importovat vybrané
 apps_folder_error|Složku nelze otevřít.
+apps_epub|Importovat EPUB
+apps_epub_error|Import se nezdařil. Vyberte nešifrovaný EPUB s přizpůsobivým rozvržením.

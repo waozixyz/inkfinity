@@ -4,6 +4,7 @@ import * as http from "ziran/http/text";
 import { owner, accountKey, word } from "./session";
 import { catalog, catalogUrl } from "./catalog";
 import { classics, recognize, type Book } from "./paperclip";
+import { cancelEpub, epubFrame } from "./epub-import";
 import { closeGallery, galleryFrame } from "./gallery";
 import { readVolume } from "./reader/reader";
 
@@ -23,6 +24,7 @@ function key(id: string) {
   return owner.value + "-" + id;
 }
 export function loadShelf() {
+  cancelEpub();
   closeGallery();
   if (task) {
     if (online || pendingQuery) http.cancel(task);
@@ -100,6 +102,7 @@ export function acquire(locale: number, book?: Book) {
   } else status.value = result.state === "cancelled" ? "" : "error";
 }
 export function transferFrame(): boolean {
+  if (epubFrame(saveBook)) return true;
   if (galleryFrame(saveBook)) return true;
   if (!task || accountKey() !== owner.value) return false;
   const result = online || pendingQuery ? http.poll(task) : files.poll(task);
@@ -139,7 +142,7 @@ export function saveBook(name: string, raw: string, source?: Book) {
     return false;
   const body = raw.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
   const book = source ?? recognize(name, body, [...books.value, ...matches.value]);
-  if (!source) {
+  if (!source || source.id.startsWith("epub-")) {
     const base = book.id;
     let suffix = 1;
     while (books.value.some((item) => item.id === book.id))
