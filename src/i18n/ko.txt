@@ -47,3 +47,7 @@ apps_search|검색
 apps_more|책 더 보기
 apps_empty|검색된 책이 없습니다.
 apps_search_error|카탈로그를 검색할 수 없습니다.
+apps_folder|폴더
+apps_browse|찾아보기
+apps_selected|선택한 책 가져오기
+apps_folder_error|폴더를 열 수 없습니다.

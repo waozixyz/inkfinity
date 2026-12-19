@@ -47,3 +47,7 @@ apps_search|Buscar
 apps_more|Más libros
 apps_empty|No se encontraron libros.
 apps_search_error|No se pudo consultar el catálogo.
+apps_folder|Carpeta
+apps_browse|Explorar
+apps_selected|Importar selección
+apps_folder_error|No se pudo abrir la carpeta.

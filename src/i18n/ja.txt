@@ -47,3 +47,7 @@ apps_search|検索
 apps_more|さらに表示
 apps_empty|本が見つかりません。
 apps_search_error|カタログを検索できませんでした。
+apps_folder|フォルダ
+apps_browse|参照
+apps_selected|選択した本を取り込む
+apps_folder_error|フォルダを開けませんでした。

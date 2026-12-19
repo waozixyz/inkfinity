@@ -118,3 +118,14 @@
 .ink-row.ink-field input {
   width: auto;
 }
+.ink-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.ink-gallery button.ink-entry {
+  min-height: 68px;
+  font-size: 16px;
+  color: var(--mui-text);
+  border: 1px solid var(--mui-outline);
+}

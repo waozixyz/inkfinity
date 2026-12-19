@@ -47,3 +47,7 @@ apps_search|Rechercher
 apps_more|Plus de livres
 apps_empty|Aucun livre trouvé.
 apps_search_error|Recherche dans le catalogue impossible.
+apps_folder|Dossier
+apps_browse|Parcourir
+apps_selected|Importer la sélection
+apps_folder_error|Impossible d’ouvrir ce dossier.

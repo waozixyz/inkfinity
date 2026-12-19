@@ -47,3 +47,7 @@ apps_search|Hledat
 apps_more|Další knihy
 apps_empty|Žádné knihy nenalezeny.
 apps_search_error|Katalog se nepodařilo prohledat.
+apps_folder|Složka
+apps_browse|Procházet
+apps_selected|Importovat vybrané
+apps_folder_error|Složku nelze otevřít.

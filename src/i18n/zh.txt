@@ -47,3 +47,7 @@ apps_search|搜索
 apps_more|更多图书
 apps_empty|未找到图书。
 apps_search_error|无法搜索目录。
+apps_folder|文件夹
+apps_browse|浏览
+apps_selected|导入所选图书
+apps_folder_error|无法打开此文件夹。

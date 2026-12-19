@@ -47,3 +47,7 @@ apps_search|Искать
 apps_more|Ещё книги
 apps_empty|Книги не найдены.
 apps_search_error|Ошибка поиска по каталогу.
+apps_folder|Папка
+apps_browse|Обзор
+apps_selected|Импортировать выбранное
+apps_folder_error|Не удалось открыть папку.

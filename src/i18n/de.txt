@@ -47,3 +47,7 @@ apps_search|Suchen
 apps_more|Weitere Bücher
 apps_empty|Keine Bücher gefunden.
 apps_search_error|Katalogsuche fehlgeschlagen.
+apps_folder|Ordner
+apps_browse|Durchsuchen
+apps_selected|Auswahl importieren
+apps_folder_error|Ordner konnte nicht geöffnet werden.

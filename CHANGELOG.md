@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Browse a chosen folder and import selected text and Markdown books. Keep
+  same-named books separate and release folder access on account changes.
+
 - Search Project Gutenberg by title or author, browse additional results and
   use the returned details in Paperclip and the reading log. Clear searches and
   cancel unfinished transfers when switching accounts.

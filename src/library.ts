@@ -4,6 +4,7 @@ import * as http from "ziran/http/text";
 import { owner, accountKey, word } from "./session";
 import { catalog, catalogUrl } from "./catalog";
 import { classics, recognize, type Book } from "./paperclip";
+import { closeGallery, galleryFrame } from "./gallery";
 import { readVolume } from "./reader/reader";
 
 const first = { id: "tao", title: "Tao Te Ching", author: "Lao Tzu" };
@@ -22,6 +23,7 @@ function key(id: string) {
   return owner.value + "-" + id;
 }
 export function loadShelf() {
+  closeGallery();
   if (task) {
     if (online || pendingQuery) http.cancel(task);
     else files.cancel(task);
@@ -98,6 +100,7 @@ export function acquire(locale: number, book?: Book) {
   } else status.value = result.state === "cancelled" ? "" : "error";
 }
 export function transferFrame(): boolean {
+  if (galleryFrame(saveBook)) return true;
   if (!task || accountKey() !== owner.value) return false;
   const result = online || pendingQuery ? http.poll(task) : files.poll(task);
   if (result.state === "pending") return false;
@@ -123,20 +126,30 @@ export function transferFrame(): boolean {
   status.value = result.state === "cancelled" ? "" : "error";
   if (result.state !== "done") return true;
   const raw = "text" in result ? result.text : result.status === 200 ? result.body : "";
-  if (!raw.trim() || raw.includes("\u0000")) return true;
-  const body = raw.replace(/\r\n?/g, "\n");
-  const book =
-    online ??
-    recognize("name" in result ? result.name : "", body, [
-      ...books.value,
-      ...matches.value
-    ]);
+  if (saveBook("name" in result ? result.name : "", raw, online)) status.value = "";
+  return true;
+}
+export function saveBook(name: string, raw: string, source?: Book) {
+  if (
+    !owner.value ||
+    owner.value !== accountKey() ||
+    !raw.trim() ||
+    raw.includes("\u0000")
+  )
+    return false;
+  const body = raw.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+  const book = source ?? recognize(name, body, [...books.value, ...matches.value]);
+  if (!source) {
+    const base = book.id;
+    let suffix = 1;
+    while (books.value.some((item) => item.id === book.id))
+      book.id = base + "-" + suffix++;
+  }
   const items = [...books.value.slice(1), book];
   writeData("inkfinity", key(book.id), body);
-  if (readData("inkfinity", key(book.id), "") !== body) return true;
+  if (readData("inkfinity", key(book.id), "") !== body) return false;
   writeData("inkfinity", key("shelf"), JSON.stringify(items));
-  if (readData("inkfinity", key("shelf"), "") !== JSON.stringify(items)) return true;
+  if (readData("inkfinity", key("shelf"), "") !== JSON.stringify(items)) return false;
   books.value = [first, ...items];
-  status.value = "";
   return true;
 }

@@ -10,7 +10,14 @@ and packages that image as `build/inkfinity` for the native renderer.
 - Read the illustrated Tao Te Ching, import UTF-8 plain text or Markdown as text,
   or search Project Gutenberg by title or author. Select More books to load the
   next results. Clear the query and search to return to featured titles.
-- The native picker opens one file at a time. Imports and online downloads
+- Choose Folder to browse a local directory. Select individual books, then
+  choose Import selected. The gallery shows `.txt`, `.text` and `.md` files
+  directly in that folder. It skips hidden files and subfolders. The picker
+  accepts up to 1,024 files. Each successful import is saved immediately.
+  Cancelling leaves completed copies on the shelf. Folder access ends when
+  leaving the gallery, changing accounts or closing Inkfinity. Folder selection
+  is available on Linux, Android and browsers with directory inputs.
+- Imports and online downloads
   require a UTF-8 text edition up to 1 MiB. The shelf stores copies for offline
   reading. PDF, EPUB and automatic folder indexing are not supported.
   Check local copyright terms before downloading.

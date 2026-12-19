@@ -31,6 +31,15 @@ import {
   status,
   transferFrame
 } from "./src/library";
+import {
+  gallery,
+  folder,
+  busy,
+  failed,
+  closeGallery,
+  browse,
+  importSelected
+} from "./src/gallery";
 import { draft, edit, invalid, loadRecords, records, cards, save } from "./src/records";
 import { recognize, type Book } from "./src/paperclip";
 import { ReaderOverlay, libraryBack, reading } from "./src/reader/view";
@@ -104,7 +113,49 @@ function logBook(book: Book) {
   tab.value = "records";
 }
 function Shelf() {
-  const downloading = status.value === "loading";
+  const downloading = status.value === "loading" || busy.value;
+  if (folder.value || busy.value) {
+    const count = gallery.value.filter((item) => item.selected).length;
+    return (
+      <section className="ink-stack">
+        <div className="ink-row">
+          <button onClick={closeGallery}>{text("cancel")}</button>
+          <button disabled={!count || busy.value} onClick={importSelected}>
+            {text("selected")} ({count})
+          </button>
+        </div>
+        <strong>{folder.value}</strong>
+        {busy.value ? <span role="status">{text("loading")}</span> : undefined}
+        {failed.value ? <span role="alert">{text("error")}</span> : undefined}
+        {!busy.value && !gallery.value.length ? (
+          <span>{text("empty")}</span>
+        ) : undefined}
+        <div className="ink-gallery">
+          {gallery.value.map((entry) => (
+            <button
+              className="ink-entry"
+              key={entry.index}
+              style={
+                "width:" +
+                (contentWidth() >= 550 ? (contentWidth() - 12) / 2 : contentWidth()) +
+                "px" +
+                (entry.selected ? ";background:#21594f;color:#fff" : "")
+              }
+              aria-pressed={entry.selected}
+              disabled={busy.value}
+              onClick={() => {
+                entry.selected = !entry.selected;
+                gallery.value = gallery.value.slice();
+              }}
+            >
+              {entry.selected ? "✓ " : "○ "}
+              {entry.name}
+            </button>
+          ))}
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="ink-stack">
       <div className="ink-row">
@@ -124,6 +175,16 @@ function Shelf() {
         >
           {text("import")}
         </button>
+        <button
+          disabled={downloading}
+          onClick={() => {
+            store.value = false;
+            status.value = "";
+            browse(language.value);
+          }}
+        >
+          {text("folder")}
+        </button>
       </div>
       {store.value ? (
         <div className="ink-row ink-field">
@@ -142,6 +203,7 @@ function Shelf() {
           </button>
         </div>
       ) : undefined}
+      {failed.value ? <span role="alert">{text("folder_error")}</span> : undefined}
       {status.value ? <p role="status">{text(status.value)}</p> : undefined}
       {(store.value ? matches.value : books.value).map((book) => {
         const owned = books.value.some((item) => item.id === book.id);
@@ -301,6 +363,10 @@ function App() {
       onKeyDown={(e) => {
         if (e.key !== "Escape") return false;
         if (libraryBack()) return true;
+        if (folder.value || busy.value) {
+          closeGallery();
+          return true;
+        }
         if (draft.value) draft.value = undefined;
         else if (tab.value !== "app_name_library") home();
         else return false;
@@ -320,6 +386,7 @@ function App() {
             <h1>Inkfinity</h1>
             <button
               onClick={() => {
+                closeGallery();
                 tab.value = "profile";
               }}
             >
@@ -333,6 +400,7 @@ function App() {
                 aria-pressed={key === tab.value}
                 style={key === tab.value ? "background:#21594f;color:#ffffff" : ""}
                 onClick={() => {
+                  if (key !== "app_name_library") closeGallery();
                   tab.value = key;
                 }}
               >
