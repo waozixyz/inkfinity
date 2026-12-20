@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Remove the embedded journal scanner and its camera and OCR dependencies. Existing journal entries remain readable.
 - Update the embedded journal so Inkfinity builds without Waozi Printing.
 - Import local unencrypted, reflowable EPUB books. Read chapters in the
   publisher’s order and resume from the saved page for the active account.
